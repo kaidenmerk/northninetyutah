@@ -114,7 +114,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
             {portfolioCategories.map((project) => (
               <div key={project.title} className="group">
-                <div className="relative h-64 bg-gray-300 rounded-lg overflow-hidden mb-4">
+                <div className="relative h-64 rounded-lg overflow-hidden mb-4">
                   <Image
                     src={project.image}
                     alt={project.alt}

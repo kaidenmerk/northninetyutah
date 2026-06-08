@@ -27,14 +27,15 @@ export default function RadcliffPlace() {
         </div>
       </section>
 
-      {/* Project Hero Image */}
+      {/* Featured project photo */}
       <section className="py-12">
         <div className="container">
-          <div className="relative h-96 bg-gray-300 rounded-lg overflow-hidden">
+          <div className="relative h-96 rounded-lg overflow-hidden">
             <Image
               src={projectGalleries.radcliffPlace[0].src}
               alt={projectGalleries.radcliffPlace[0].alt}
               fill
+              priority
               sizes="100vw"
               className="object-cover"
             />
@@ -57,18 +58,19 @@ export default function RadcliffPlace() {
         </div>
       </section>
 
-      {/* Project Images Gallery */}
+      {/* Project photo gallery */}
       <section className="py-16 md:py-24 bg-secondary">
         <div className="container">
           <h2 className="text-3xl md:text-4xl font-bold mb-12">Project Gallery</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {projectGalleries.radcliffPlace.map((image) => (
-              <div key={image.src} className="relative h-64 bg-gray-300 rounded-lg overflow-hidden">
+              <div key={image.src} className="relative h-64 rounded-lg overflow-hidden">
                 <Image
                   src={image.src}
                   alt={image.alt}
                   fill
+                  loading="eager"
                   sizes="(min-width: 768px) 50vw, 100vw"
                   className="object-cover"
                 />

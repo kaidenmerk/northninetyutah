@@ -28,11 +28,12 @@ export default function Portfolio() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {portfolioCategories.map((project) => (
               <div key={project.title} className="group">
-                <div className="relative h-72 bg-gray-300 rounded-lg overflow-hidden mb-4">
+                <div className="relative h-72 rounded-lg overflow-hidden mb-4">
                   <Image
                     src={project.image}
                     alt={project.alt}
                     fill
+                    loading="eager"
                     sizes="(min-width: 768px) 33vw, 100vw"
                     className="object-cover group-hover:scale-105 transition duration-500"
                   />
