@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #1a1a1a;
+  background-color: #ffffff;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Utility classes */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section-title {
+  @apply text-4xl md:text-5xl font-bold text-primary mb-6;
+}
+
+.section-subtitle {
+  @apply text-lg md:text-xl text-gray-600 mb-12;
+}
+
+.btn-primary {
+  @apply bg-primary text-white px-8 py-3 rounded font-semibold hover:bg-gray-800 transition;
+}
+
+.btn-secondary {
+  @apply bg-secondary text-primary px-8 py-3 rounded font-semibold hover:bg-gray-100 transition;
+}
+
+.fade-in {
+  animation: fadeIn 0.6s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
