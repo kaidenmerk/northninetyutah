@@ -140,7 +140,7 @@ export const portfolioCategories = [
   {
     title: 'Radcliff Place',
     category: 'Strategic Remodel',
-    description: 'A connected, modern living-space remodel carried forward as a coming-soon portfolio project.',
+    description: 'A connected, modern living-space remodel. Full project details coming soon.',
     year: 'Coming Soon',
     href: '/portfolio/radcliff-place',
     image: northNinetyImages.radcliffLiving,

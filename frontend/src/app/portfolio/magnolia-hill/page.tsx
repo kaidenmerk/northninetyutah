@@ -49,7 +49,7 @@ export default function MagnoliaHill() {
           <h2 className="text-3xl md:text-4xl font-bold mb-6">Project Overview</h2>
 
           <p className="text-lg text-gray-600 mb-6">
-            Magnolia Hill preserves the original site&apos;s custom-home portfolio concept: a modern residence with timeless appeal, open living areas, strong natural light, and careful finish selections.
+            Magnolia Hill is a modern residence with timeless appeal, open living areas, strong natural light, and careful finish selections.
           </p>
 
           <p className="text-lg text-gray-600 mb-12">
