@@ -1,40 +1,23 @@
 export const brand = {
-  name: 'Akamai Builds',
-  legalName: 'Akamai Construction',
-  tagline: 'Modern homes, remodels, and outdoor living construction for Southern Utah.',
+  name: 'North Ninety Homes',
+  tagline: 'Custom homes, renovations, and remodels for Utah County and the Wasatch Front.',
   mission:
-    'Build intentional homes, strategic remodels, outdoor spaces, and custom construction projects with sharp communication, hands-on craftsmanship, and details that hold up.',
+    'Build custom homes and renovations with careful planning, hands-on craftsmanship, clear communication, and details that hold up long after the final walkthrough.',
 }
 
 export const contact = {
-  phoneDisplay: '435-619-7044',
-  phoneHref: '+14356197044',
-  email: 'info@akamaibuilds.com',
-  area: 'St. George, Washington County, and Southern Utah',
+  phoneDisplay: '208.280.2046',
+  phoneHref: '+12082802046',
+  email: 'info@northninetyhomes.com',
+  area: 'Utah County and the Wasatch Front',
 }
 
 export const navigation = [
   { href: '/', label: 'Home' },
   { href: '/about', label: 'About' },
   { href: '/services', label: 'Services' },
-  { href: '/outdoor-construction', label: 'Outdoor Construction' },
   { href: '/portfolio', label: 'Portfolio' },
 ]
-
-export const images = {
-  pool:
-    'https://static.wixstatic.com/media/3b732f_257d7ac42a8444c3a3904abcd9ac564b~mv2.jpg/v1/fill/w_933,h_525,q_90,enc_avif,quality_auto/3b732f_257d7ac42a8444c3a3904abcd9ac564b~mv2.jpg',
-  poolDetail:
-    'https://static.wixstatic.com/media/3b732f_935dcbe363df4361bc50313e03d7f4d9~mv2.jpeg/v1/fill/w_933,h_525,q_90,enc_avif,quality_auto/3b732f_935dcbe363df4361bc50313e03d7f4d9~mv2.jpeg',
-  backyard:
-    'https://static.wixstatic.com/media/3b732f_99eb3d967fdd449295a90f98fbc1c9d4~mv2.jpg/v1/fill/w_933,h_525,q_90,enc_avif,quality_auto/3b732f_99eb3d967fdd449295a90f98fbc1c9d4~mv2.jpg',
-  kitchen:
-    'https://static.wixstatic.com/media/3b732f_881e58bbfb474d9db32b1650e6e36c30~mv2.jpg/v1/fill/w_657,h_493,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_7086.jpg',
-  firepit:
-    'https://static.wixstatic.com/media/3b732f_f24c43823a2044fdbe794e6d403e1cd7~mv2.jpg/v1/fill/w_658,h_493,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_9077.jpg',
-  construction:
-    'https://static.wixstatic.com/media/3b732f_5dd00c9f513e4ab9bb31cd124f2cf627~mv2.jpg/v1/fill/w_646,h_646,q_90,enc_avif,quality_auto/3b732f_5dd00c9f513e4ab9bb31cd124f2cf627~mv2.jpg',
-}
 
 export const northNinetyImages = {
   magnoliaExterior:
@@ -65,18 +48,18 @@ export const northNinetyImages = {
 
 export const projectGalleries = {
   magnoliaHill: [
-    { src: northNinetyImages.magnoliaExterior, alt: 'Magnolia Hill exterior view from the original North Ninety portfolio' },
-    { src: northNinetyImages.magnoliaLiving, alt: 'Magnolia Hill open living area from the original North Ninety portfolio' },
-    { src: northNinetyImages.magnoliaKitchen, alt: 'Magnolia Hill kitchen detail from the original North Ninety portfolio' },
-    { src: northNinetyImages.magnoliaBedroom, alt: 'Magnolia Hill bedroom from the original North Ninety portfolio' },
-    { src: northNinetyImages.magnoliaBath, alt: 'Magnolia Hill bathroom from the original North Ninety portfolio' },
+    { src: northNinetyImages.magnoliaExterior, alt: 'Magnolia Hill exterior view' },
+    { src: northNinetyImages.magnoliaLiving, alt: 'Magnolia Hill open living area' },
+    { src: northNinetyImages.magnoliaKitchen, alt: 'Magnolia Hill kitchen detail' },
+    { src: northNinetyImages.magnoliaBedroom, alt: 'Magnolia Hill bedroom' },
+    { src: northNinetyImages.magnoliaBath, alt: 'Magnolia Hill bathroom' },
   ],
   radcliffPlace: [
-    { src: northNinetyImages.radcliffLiving, alt: 'Radcliff Place open living and kitchen area from the original North Ninety portfolio' },
-    { src: northNinetyImages.radcliffKitchen, alt: 'Radcliff Place covered patio and fireplace from the original North Ninety portfolio' },
-    { src: northNinetyImages.radcliffPorch, alt: 'Radcliff Place outdoor fireplace deck from the original North Ninety portfolio' },
-    { src: northNinetyImages.radcliffBedroom, alt: 'Radcliff Place bedroom from the original North Ninety portfolio' },
-    { src: northNinetyImages.radcliffBath, alt: 'Radcliff Place bathroom from the original North Ninety portfolio' },
+    { src: northNinetyImages.radcliffLiving, alt: 'Radcliff Place open living and kitchen area' },
+    { src: northNinetyImages.radcliffKitchen, alt: 'Radcliff Place kitchen detail' },
+    { src: northNinetyImages.radcliffPorch, alt: 'Radcliff Place covered porch' },
+    { src: northNinetyImages.radcliffBedroom, alt: 'Radcliff Place bedroom' },
+    { src: northNinetyImages.radcliffBath, alt: 'Radcliff Place bathroom' },
   ],
 }
 
@@ -84,88 +67,57 @@ export const serviceCards = [
   {
     title: 'Custom Home Builds',
     description:
-      'Modern homes built from the ground up with your vision, your property, and long-term value in mind.',
+      'Modern homes built from the ground up around your lot, your family, and the way you actually live.',
     details: ['Full project planning', 'Modern design direction', 'Quality construction oversight'],
-    image: images.backyard,
-    alt: 'Akamai Builds custom home and outdoor living project',
-    href: '/services',
+    image: northNinetyImages.magnoliaExterior,
+    alt: 'A North Ninety Homes custom home exterior',
   },
   {
     title: 'Whole Home Renovations',
     description:
-      'Complete renovation work that modernizes existing homes while respecting what already works.',
+      'Complete renovation work that modernizes an existing home while respecting what already works about it.',
     details: ['Structural and layout improvements', 'Updated finishes and systems', 'Phased project coordination'],
-    image: images.construction,
-    alt: 'Akamai Builds renovation and construction craftsmanship',
-    href: '/services',
+    image: northNinetyImages.groveExterior,
+    alt: 'A North Ninety Homes whole-home renovation exterior',
   },
   {
     title: 'Kitchen & Bathroom Remodels',
     description:
-      'High-impact remodels for the most-used rooms in the home, built for daily function and durable finish quality.',
+      'High-impact remodels for the most-used rooms in the house, built for daily function and durable finish quality.',
     details: ['Layout optimization', 'Cabinetry and finish planning', 'Fixture, tile, and storage details'],
-    image: images.kitchen,
-    alt: 'Akamai Builds kitchen and finish construction',
-    href: '/services',
-  },
-  {
-    title: 'Custom Pools',
-    description:
-      'Custom pool and spa builds planned around your yard, your lifestyle, and the way Southern Utah lives outside.',
-    details: ['3D yard scans and concepts', 'Shotcrete pool construction', 'Tile, coping, decking, and equipment planning'],
-    image: images.pool,
-    alt: 'Akamai Builds custom pool and backyard project',
-    href: '/outdoor-construction',
-  },
-  {
-    title: 'Outdoor Kitchens & Firepits',
-    description:
-      'Steel-framed outdoor kitchens and fire features built for real cooking, gathering, and long-term durability.',
-    details: ['Welded steel module frames', 'Cement backer board ready for finish materials', 'Custom or modular layouts'],
-    image: images.kitchen,
-    alt: 'Akamai Builds outdoor kitchen frame and backyard project',
-    href: '/outdoor-construction',
-  },
-  {
-    title: 'Complete Backyard Builds',
-    description:
-      'Pools, kitchens, firepits, hardscape, and layout details coordinated as one complete outdoor environment.',
-    details: ['Backyard planning', 'Outdoor living zones', 'Owner-led construction coordination'],
-    image: images.backyard,
-    alt: 'Akamai Builds complete backyard outdoor living project',
-    href: '/outdoor-construction',
+    image: northNinetyImages.magnoliaKitchen,
+    alt: 'A North Ninety Homes kitchen remodel',
   },
   {
     title: 'Project Management',
     description:
-      'Practical oversight from early planning through construction, schedule coordination, and final walkthrough.',
+      'Practical oversight from early planning through construction, scheduling, and the final walkthrough.',
     details: ['Timeline management', 'Budget awareness', 'Contractor and trade coordination'],
-    image: images.construction,
-    alt: 'Akamai Builds project management and construction craftsmanship',
-    href: '/services',
+    image: northNinetyImages.radcliffLiving,
+    alt: 'A North Ninety Homes project interior',
   },
 ]
 
-export const outdoorProcess = [
+export const process = [
   {
     step: '1',
     title: 'Consultation',
-    description: 'We talk through the yard, the budget, the must-haves, and whether the project is a good fit both ways.',
+    description: 'We talk through the property, the budget, the must-haves, and whether the project is a good fit both ways.',
   },
   {
     step: '2',
     title: 'Design & Planning',
-    description: 'For custom backyards, we use site information and 3D thinking to shape a plan that fits the property.',
+    description: 'We shape a plan that fits the lot, the layout, and the way you want the finished home to work.',
   },
   {
     step: '3',
     title: 'Pre-Construction',
-    description: 'Permitting, engineering, expectations, schedule, and site prep are aligned before the yard becomes a jobsite.',
+    description: 'Permitting, engineering, expectations, schedule, and site prep are aligned before framing starts.',
   },
   {
     step: '4',
     title: 'Build & Walkthrough',
-    description: 'Akamai coordinates the work, keeps communication clear, and walks the finished space before handoff.',
+    description: 'We coordinate the trades, keep communication clear, and walk the finished home before handoff.',
   },
 ]
 
@@ -173,11 +125,11 @@ export const portfolioCategories = [
   {
     title: 'Magnolia Hill',
     category: 'Custom Home',
-    description: 'A modern custom home concept with timeless appeal, open living, and refined finish details.',
+    description: 'A modern custom home with timeless appeal, open living, and refined finish details.',
     year: '2024',
     href: '/portfolio/magnolia-hill',
     image: northNinetyImages.magnoliaExterior,
-    alt: 'Magnolia Hill exterior from the original North Ninety portfolio',
+    alt: 'Magnolia Hill custom home exterior',
   },
   {
     title: 'Radcliff Place',
@@ -186,35 +138,14 @@ export const portfolioCategories = [
     year: 'Coming Soon',
     href: '/portfolio/radcliff-place',
     image: northNinetyImages.radcliffLiving,
-    alt: 'Radcliff Place living space from the original North Ninety portfolio',
+    alt: 'Radcliff Place living space',
   },
   {
     title: 'Grove Creek Lane',
     category: 'Whole Home Renovation',
-    description: 'A renovation concept centered on a contemporary kitchen, updated baths, and cohesive living spaces.',
+    description: 'A renovation centered on a contemporary kitchen, updated baths, and cohesive living spaces.',
     year: '2023',
     image: northNinetyImages.groveExterior,
-    alt: 'Grove Creek Lane exterior from the original North Ninety portfolio',
-  },
-  {
-    title: 'Pools & Backyards',
-    category: 'Outdoor Construction',
-    description: 'Custom pools, spas, decking, layout planning, and complete backyard environments.',
-    image: images.poolDetail,
-    alt: 'Finished Akamai Builds pool and backyard',
-  },
-  {
-    title: 'Outdoor Kitchens & Firepits',
-    category: 'Outdoor Living',
-    description: 'Steel-framed kitchen modules, built-in grills, counters, firepits, and gathering spaces.',
-    image: images.firepit,
-    alt: 'Akamai Builds outdoor kitchen and firepit work',
-  },
-  {
-    title: 'General Construction',
-    category: 'Custom Build Work',
-    description: 'Fabrication, masonry, concrete, remodel details, and practical construction problem solving.',
-    image: images.construction,
-    alt: 'Akamai Builds custom construction detail',
+    alt: 'Grove Creek Lane exterior',
   },
 ]
