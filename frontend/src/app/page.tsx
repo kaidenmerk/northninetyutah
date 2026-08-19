@@ -2,10 +2,10 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { Header } from '@/components/Header'
 import { Footer } from '@/components/Footer'
-import { brand, images, outdoorProcess, portfolioCategories, serviceCards } from '@/lib/site'
-import { ArrowRight, BarChart3, Clipboard, Flame, Hammer, Home as HomeIcon } from 'lucide-react'
+import { brand, northNinetyImages, process, portfolioCategories, serviceCards } from '@/lib/site'
+import { ArrowRight, BarChart3, Clipboard, Hammer, Home as HomeIcon } from 'lucide-react'
 
-const serviceIcons = [HomeIcon, Hammer, Clipboard, HomeIcon, Flame, Hammer, BarChart3]
+const serviceIcons = [HomeIcon, Hammer, Clipboard, BarChart3]
 
 export default function HomePage() {
   return (
@@ -15,8 +15,8 @@ export default function HomePage() {
       {/* Hero Section */}
       <section className="relative text-white py-14 md:py-16 overflow-hidden">
         <Image
-          src={images.pool}
-          alt="Akamai Builds custom pool and backyard construction"
+          src={northNinetyImages.magnoliaExterior}
+          alt="A North Ninety Homes custom home exterior"
           fill
           priority
           sizes="100vw"
@@ -25,22 +25,22 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-black/65" />
         <div className="container relative">
           <div className="max-w-3xl">
-            <p className="text-sm font-semibold uppercase mb-4 text-gray-200">Southern Utah Custom Construction</p>
+            <p className="text-sm font-semibold uppercase mb-4 text-gray-200">Utah County Custom Home Builder</p>
             <h1 className="text-5xl md:text-6xl font-bold mb-6">
-              {brand.name} builds modern homes, remodels, pools, kitchens, and backyards with skill.
+              {brand.name} builds custom homes made to live in, not just to look at.
             </h1>
             <p className="text-xl md:text-2xl text-gray-200 mb-8">
-              Smart construction. Clear communication. Details that hold up.
+              Careful planning. Clear communication. Details that hold up.
             </p>
             <p className="text-lg text-gray-200 mb-8 max-w-2xl">
-              We bring custom homes, strategic remodels, investment-ready projects, pools, outdoor kitchens, firepits, and full backyard environments together under one modern Akamai Builds brand.
+              Custom home builds, whole-home renovations, and kitchen and bathroom remodels across Utah County and the Wasatch Front.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link href="/contact" className="inline-flex items-center justify-center btn-primary">
                 Start Your Project <ArrowRight className="ml-2" size={20} />
               </Link>
-              <Link href="/outdoor-construction" className="inline-flex items-center justify-center bg-white text-primary px-8 py-3 rounded font-semibold hover:bg-gray-100 transition">
-                Outdoor Construction
+              <Link href="/portfolio" className="inline-flex items-center justify-center bg-white text-primary px-8 py-3 rounded font-semibold hover:bg-gray-100 transition">
+                View Our Work
               </Link>
             </div>
           </div>
@@ -52,7 +52,7 @@ export default function HomePage() {
         <div className="container">
           <h2 className="section-title text-center mb-6">What We Build</h2>
           <p className="text-center text-gray-600 mb-12 max-w-2xl mx-auto text-lg">
-            Custom homes, strategic remodels, outdoor living spaces, and construction work led by hands-on builders.
+            Custom homes, whole-home renovations, and remodels led by a hands-on builder.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
@@ -82,21 +82,21 @@ export default function HomePage() {
         <div className="container">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="section-title mb-6">Modern Homes, Outdoor Living, One Builder</h2>
+              <h2 className="section-title mb-6">One Builder, Start to Finish</h2>
               <p className="text-gray-600 mb-6 text-lg">
-                Akamai Builds keeps the original focus on design-forward homes, strategic remodels, and practical project management while adding a deeper outdoor construction specialty.
+                North Ninety Homes focuses on design-forward custom homes, whole-home renovations, and remodels that respect the house they start from.
               </p>
               <p className="text-gray-600 mb-8 text-lg">
-                The Akamai name comes from Hawaii and means smart, clever, or skillful. That fits the combined work: careful planning, clean execution, and outdoor spaces that feel connected to the home.
+                Every project runs through careful planning, clean execution, and a builder who stays reachable from the first meeting to the final walkthrough.
               </p>
               <Link href="/about" className="inline-block btn-primary">
-                About Akamai
+                About North Ninety
               </Link>
             </div>
             <div className="relative h-96 rounded-lg overflow-hidden">
               <Image
-                src={images.kitchen}
-                alt="Akamai Builds outdoor kitchen construction"
+                src={northNinetyImages.magnoliaKitchen}
+                alt="A North Ninety Homes kitchen"
                 fill
                 sizes="(min-width: 768px) 50vw, 100vw"
                 className="object-cover"
@@ -109,7 +109,7 @@ export default function HomePage() {
       {/* Featured Work Section */}
       <section className="py-16 md:py-24 bg-secondary">
         <div className="container">
-          <h2 className="section-title text-center mb-12">Outdoor Work With Range</h2>
+          <h2 className="section-title text-center mb-12">Featured Work</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
             {portfolioCategories.map((project) => (
@@ -148,7 +148,7 @@ export default function HomePage() {
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
-            {outdoorProcess.map((item) => (
+            {process.map((item) => (
               <div key={item.step} className="text-center">
                 <div className="w-16 h-16 bg-accent text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">{item.step}</div>
                 <h3 className="text-xl font-bold mb-2">{item.title}</h3>
@@ -168,9 +168,9 @@ export default function HomePage() {
       {/* CTA Section */}
       <section className="py-16 md:py-24 bg-primary text-white">
         <div className="container text-center">
-          <h2 className="text-3xl md:text-4xl font-bold mb-6">Build the Backyard You Actually Want to Use</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mb-6">Let&apos;s Build Something Worth Living In</h2>
           <p className="text-lg text-gray-300 mb-8 max-w-2xl mx-auto">
-            Whether you need a custom home, a remodel, a pool, a full outdoor kitchen, a firepit, or a complete backyard plan, Akamai Builds can help shape it and build it right.
+            Whether you are planning a custom home, a full renovation, or a kitchen and bath remodel, North Ninety Homes can help shape it and build it right.
           </p>
           <Link href="/contact" className="inline-block bg-white text-primary px-8 py-3 rounded font-semibold hover:bg-gray-100 transition">
             Get in Touch
