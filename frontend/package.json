@@ -1,7 +1,7 @@
 {
-  "name": "akamai-builds",
+  "name": "north-ninety-homes",
   "version": "1.0.0",
-  "description": "Akamai Builds - Southern Utah outdoor construction and custom build website",
+  "description": "North Ninety Homes - Utah County custom home builder website",
   "private": true,
   "type": "module",
   "scripts": {

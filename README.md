@@ -1,6 +1,6 @@
-# North Ninety Utah - Website Repository
+# North Ninety Homes - Website Repository
 
-Complete website for North Ninety Utah Custom Homes, organized with a frontend folder structure.
+Complete website for North Ninety Homes, a custom home builder serving Utah County and the Wasatch Front.
 
 ## 📁 Repository Structure
 
@@ -75,7 +75,7 @@ bun run start
 Landing page featuring hero section, service overview, about preview, featured projects, process explanation, testimonials, and call-to-action.
 
 ### About (`/about`)
-Information about North Ninety Utah, company mission, and core values.
+Information about North Ninety Homes, company mission, and core values.
 
 ### Services (`/services`)
 Detailed descriptions of all services offered:
@@ -105,7 +105,7 @@ To customize the site for your branch:
 1. **Update Company Information**: Edit contact details in `frontend/src/app/contact/page.tsx`
 2. **Modify Colors**: Adjust Tailwind config in `frontend/tailwind.config.ts`
 3. **Add Portfolio Projects**: Create new project directories in `frontend/src/app/portfolio/`
-4. **Update Company Name**: Replace "North Ninety Utah" throughout with your branch name
+4. **Update Company Name**: Update brand strings in `frontend/src/lib/site.ts`
 5. **Add Images**: Place images in `frontend/public/` folder and update references in components
 
 ## Future Enhancements

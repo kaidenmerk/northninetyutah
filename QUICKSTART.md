@@ -2,6 +2,8 @@
 
 ## Project Structure
 
+Next.js site for **North Ninety Homes**, a custom home builder in Utah County.
+
 ```
 northninetyutah/
 ├── frontend/                    # Next.js application (Bun-ready)
