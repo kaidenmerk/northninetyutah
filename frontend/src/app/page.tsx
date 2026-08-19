@@ -119,6 +119,7 @@ export default function HomePage() {
                     src={project.image}
                     alt={project.alt}
                     fill
+                    loading="eager"
                     sizes="(min-width: 768px) 33vw, 100vw"
                     className="object-cover group-hover:scale-105 transition duration-500"
                   />
