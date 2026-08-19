@@ -2,11 +2,11 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { Header } from '@/components/Header'
 import { Footer } from '@/components/Footer'
-import { brand, images } from '@/lib/site'
+import { brand, northNinetyImages } from '@/lib/site'
 
 export const metadata = {
-  title: 'About Akamai Builds',
-  description: 'Learn about Akamai Builds, a Southern Utah construction company focused on custom homes, remodels, outdoor construction, craft, and communication.',
+  title: 'About North Ninety Homes',
+  description: 'North Ninety Homes is a custom home builder serving Utah County and the Wasatch Front, focused on craftsmanship, communication, and follow-through.',
 }
 
 export default function About() {
@@ -18,7 +18,7 @@ export default function About() {
       <section className="bg-primary text-white py-20">
         <div className="container">
           <h1 className="text-5xl md:text-6xl font-bold mb-6">About {brand.name}</h1>
-          <p className="text-xl text-gray-300">Custom homes, remodels, outdoor living, and licensed construction support.</p>
+          <p className="text-xl text-gray-300">Custom homes, renovations, and remodels for Utah County and the Wasatch Front.</p>
         </div>
       </section>
 
@@ -27,21 +27,21 @@ export default function About() {
         <div className="container">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-16">
             <div>
-              <h2 className="section-title mb-6">Rooted in Homes, Expanded Outdoors</h2>
+              <h2 className="section-title mb-6">Built on Planning and Follow-Through</h2>
               <p className="text-lg text-gray-600 mb-6">
-                Akamai Builds carries forward the original focus on modern custom homes, whole-home renovations, kitchen and bathroom remodels, and investment-ready projects. The site is now expanded with Akamai&apos;s outdoor construction work rather than replacing the home-building foundation.
+                North Ninety Homes builds modern custom homes, whole-home renovations, and kitchen and bathroom remodels across Utah County and the Wasatch Front.
               </p>
               <p className="text-lg text-gray-600 mb-6">
-                The Akamai side adds deep experience in pools, backyard environments, outdoor kitchens, firepits, 3D design, fabrication, tile, masonry, concrete, and the practical details that make construction feel finished instead of merely complete.
+                The company is owned by Miller McMillen, who stays involved in the work rather than handing it off. That means one point of contact who knows the schedule, the budget, and the details of your project.
               </p>
               <p className="text-lg text-gray-600">
-                The name Akamai comes from Hawaii, where the company was born. It means smart, clever, or skillful, and that standard shows up in how the team plans, communicates, and builds.
+                Most construction problems are communication problems. We set expectations early, keep the project moving, and finish what we start.
               </p>
             </div>
             <div className="relative h-96 rounded-lg overflow-hidden">
               <Image
-                src={images.backyard}
-                alt="Akamai Builds backyard construction project"
+                src={northNinetyImages.magnoliaLiving}
+                alt="A North Ninety Homes open living area"
                 fill
                 sizes="(min-width: 768px) 50vw, 100vw"
                 className="object-cover"
@@ -67,7 +67,7 @@ export default function About() {
             <div className="bg-white p-8 rounded-lg shadow">
               <h3 className="text-xl font-bold mb-4">Whole-Project Thinking</h3>
               <p className="text-gray-600">
-                Homes, remodels, pools, and outdoor spaces all need to work together. We plan around the full property, not isolated scopes.
+                Layout, materials, systems, and finishes all have to work together. We plan around the whole home, not isolated scopes.
               </p>
             </div>
 
@@ -79,9 +79,9 @@ export default function About() {
             </div>
 
             <div className="bg-white p-8 rounded-lg shadow">
-              <h3 className="text-xl font-bold mb-4">Smarter Building</h3>
+              <h3 className="text-xl font-bold mb-4">Details That Last</h3>
               <p className="text-gray-600">
-                From custom homes to 3D backyard planning and modular steel kitchen frames, we look for better ways to design and build.
+                The difference between a finished home and a merely complete one is in the details. We build for the years after handoff.
               </p>
             </div>
           </div>
@@ -93,7 +93,7 @@ export default function About() {
         <div className="container text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">Ready to Talk Through a Build?</h2>
           <p className="text-lg text-gray-600 mb-8">
-            Bring us the yard, the idea, or the problem. We will help you understand what is possible.
+            Bring us the lot, the idea, or the problem. We will help you understand what is possible.
           </p>
           <Link href="/contact" className="inline-block btn-primary">
             Get in Touch

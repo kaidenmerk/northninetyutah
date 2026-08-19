@@ -6,8 +6,8 @@ import { serviceCards } from '@/lib/site'
 import { CheckCircle } from 'lucide-react'
 
 export const metadata = {
-  title: 'Services | Akamai Builds',
-  description: 'Explore Akamai Builds services for custom pools, outdoor kitchens, firepits, complete backyards, and general construction in Southern Utah.',
+  title: 'Services | North Ninety Homes',
+  description: 'Custom home builds, whole-home renovations, kitchen and bathroom remodels, and project management in Utah County and the Wasatch Front.',
 }
 
 export default function Services() {
@@ -19,7 +19,7 @@ export default function Services() {
       <section className="bg-primary text-white py-20">
         <div className="container">
           <h1 className="text-5xl md:text-6xl font-bold mb-6">Services</h1>
-          <p className="text-xl text-gray-300">Custom homes, remodels, outdoor construction, and project management for Southern Utah homes.</p>
+          <p className="text-xl text-gray-300">Custom homes, renovations, remodels, and project management for Utah County homes.</p>
         </div>
       </section>
 
@@ -30,7 +30,7 @@ export default function Services() {
             {serviceCards.map((service, index) => (
               <div key={service.title} className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
                 <div className={index % 2 === 1 ? 'md:order-2' : ''}>
-                  <p className="text-sm text-accent font-semibold mb-3">Akamai Builds</p>
+                  <p className="text-sm text-accent font-semibold mb-3">North Ninety Homes</p>
                   <h2 className="text-3xl md:text-4xl font-bold mb-6">{service.title}</h2>
                   <p className="text-lg text-gray-600 mb-6">
                     {service.description}
@@ -43,8 +43,8 @@ export default function Services() {
                       </li>
                     ))}
                   </ul>
-                  <Link href={service.href} className="inline-block btn-primary">
-                    {service.href === '/outdoor-construction' ? 'Explore Outdoor Construction' : 'Learn More'}
+                  <Link href="/contact" className="inline-block btn-primary">
+                    Start a Conversation
                   </Link>
                 </div>
                 <div className={`relative h-80 rounded-lg overflow-hidden ${index % 2 === 1 ? 'md:order-1' : ''}`}>
@@ -67,7 +67,7 @@ export default function Services() {
         <div className="container">
           <h2 className="section-title text-center mb-6">How We Approach the Work</h2>
           <p className="text-center text-gray-600 mb-12 max-w-2xl mx-auto text-lg">
-            The best construction projects are clear before they are loud. Whether the work is inside, outside, or ground-up, we plan, communicate, and build with that in mind.
+            The best projects are clear before they are loud. Whether the work is a full build or a single room, we plan, communicate, and build with that in mind.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
