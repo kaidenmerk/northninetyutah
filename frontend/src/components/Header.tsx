@@ -1,10 +1,12 @@
 'use client'
 
+import Image from 'next/image'
 import Link from 'next/link'
 import { useState } from 'react'
 import { usePathname } from 'next/navigation'
 import { Menu, X } from 'lucide-react'
-import { brand, navigation } from '@/lib/site'
+import { navigation } from '@/lib/site'
+import logo from '@/assets/northninetylogo.webp'
 
 export function Header() {
   const [isOpen, setIsOpen] = useState(false)
@@ -20,9 +22,13 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50" style={{ backgroundColor: '#09080A' }}>
       <div className="container flex justify-between items-center py-6 gap-8">
-        <Link href="/" className="flex flex-col leading-none flex-shrink-0">
-          <span className="text-white text-2xl font-bold">{brand.name}</span>
-          <span className="text-gray-400 text-xs uppercase mt-1">Construction</span>
+        <Link href="/" className="flex items-center flex-shrink-0">
+          <Image
+            src={logo}
+            alt="North Ninety Homes"
+            priority
+            className="h-10 md:h-12 w-auto"
+          />
         </Link>
 
         {/* Desktop Navigation */}

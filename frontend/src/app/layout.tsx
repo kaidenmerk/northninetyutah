@@ -2,9 +2,9 @@ import type { Metadata } from "next"
 import "@/globals.css"
 
 export const metadata: Metadata = {
-  title: "Akamai Builds | Pools, Outdoor Kitchens & Backyards",
+  title: "North Ninety Homes | Custom Home Builder in Utah County",
   description:
-    "Akamai Builds designs and builds custom pools, outdoor kitchens, firepits, backyards, and custom construction projects in Southern Utah.",
+    "North Ninety Homes builds custom homes, whole-home renovations, and kitchen and bathroom remodels across Utah County and the Wasatch Front.",
 }
 
 export default function RootLayout({
