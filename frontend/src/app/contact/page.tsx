@@ -22,7 +22,7 @@ export default function Contact() {
       <section className="bg-primary text-white py-20">
         <div className="container">
           <h1 className="text-5xl md:text-6xl font-bold mb-6">Get In Touch</h1>
-          <p className="text-xl text-gray-300">Tell us about your custom home, remodel, pool, backyard, outdoor kitchen, or construction project.</p>
+          <p className="text-xl text-gray-300">Tell us about your custom home, renovation, or remodel project.</p>
         </div>
       </section>
 
@@ -67,7 +67,7 @@ export default function Contact() {
               <div className="bg-secondary p-6 rounded-lg">
                 <h3 className="text-xl font-bold mb-3">{brand.name}</h3>
                 <p className="text-gray-600">
-                  Licensed general construction support for custom homes, renovations, pools, backyards, outdoor kitchens, firepits, remodels, and custom build work.
+                  Custom home builds, whole-home renovations, kitchen and bathroom remodels, and project management across Utah County and the Wasatch Front.
                 </p>
               </div>
             </div>
@@ -78,7 +78,7 @@ export default function Contact() {
 
               {submitted && (
                 <div className="mb-6 rounded-lg bg-secondary p-4 text-gray-700">
-                  Thanks for reaching out. This demo form is static, so please call, text, or email Akamai Builds directly for the fastest response.
+                  Thanks for reaching out. This demo form is static, so please call, text, or email North Ninety Homes directly for the fastest response.
                 </div>
               )}
 
@@ -134,12 +134,8 @@ export default function Contact() {
                     <option value="">Select a project type</option>
                     <option value="custom-home">Custom Home Build</option>
                     <option value="whole-home-renovation">Whole Home Renovation</option>
-                    <option value="kitchen-bath-remodel">Kitchen or Bathroom Remodel</option>
-                    <option value="custom-pool">Custom Pool</option>
-                    <option value="outdoor-kitchen-firepit">Outdoor Kitchen or Firepit</option>
-                    <option value="complete-backyard">Complete Backyard</option>
+                    <option value="kitchen-bath-remodel">Kitchen or Bath Remodel</option>
                     <option value="project-management">Project Management</option>
-                    <option value="general-construction">General Construction</option>
                     <option value="other">Other</option>
                   </select>
                 </div>
@@ -182,21 +178,21 @@ export default function Contact() {
             <div>
               <h3 className="text-xl font-bold mb-3">What areas do you serve?</h3>
               <p className="text-gray-600">
-                Akamai Builds serves St. George, Washington County, and surrounding Southern Utah communities.
+                North Ninety Homes serves Utah County, the Wasatch Front, and surrounding communities.
               </p>
             </div>
 
             <div>
-              <h3 className="text-xl font-bold mb-3">Do you build more than pools?</h3>
+              <h3 className="text-xl font-bold mb-3">Do you take on renovations and remodels?</h3>
               <p className="text-gray-600">
-                Yes. Pools are a major focus, but Akamai also supports custom homes, renovations, kitchen and bathroom remodels, outdoor kitchens, firepits, full backyard environments, and custom construction scopes.
+                Yes. Alongside ground-up custom homes, North Ninety Homes takes on whole-home renovations, kitchen and bathroom remodels, and project management for owners running their own build.
               </p>
             </div>
 
             <div>
               <h3 className="text-xl font-bold mb-3">Do you offer design help?</h3>
               <p className="text-gray-600">
-                Yes. For custom backyard work, Akamai can help shape layouts, refine ideas, and think through the details before construction begins.
+                Yes. North Ninety Homes can help shape layouts, refine ideas, and think through the details before construction begins.
               </p>
             </div>
           </div>

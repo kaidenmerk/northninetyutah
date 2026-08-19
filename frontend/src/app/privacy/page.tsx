@@ -4,8 +4,8 @@ import { Footer } from '@/components/Footer'
 import { brand, contact } from '@/lib/site'
 
 export const metadata = {
-  title: 'Privacy Policy | Akamai Builds',
-  description: 'Privacy policy for Akamai Builds.',
+  title: 'Privacy Policy | North Ninety Homes',
+  description: 'Privacy policy for North Ninety Homes.',
 }
 
 export default function Privacy() {
