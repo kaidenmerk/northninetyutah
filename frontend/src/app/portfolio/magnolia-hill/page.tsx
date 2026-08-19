@@ -6,7 +6,7 @@ import { projectGalleries } from '@/lib/site'
 import { ArrowLeft } from 'lucide-react'
 
 export const metadata = {
-  title: 'Magnolia Hill | Akamai Builds Portfolio',
+  title: 'Magnolia Hill | North Ninety Homes Portfolio',
   description: 'A modern custom home concept featuring open living, high-end finishes, and outdoor connection.',
 }
 
@@ -53,7 +53,7 @@ export default function MagnoliaHill() {
           </p>
 
           <p className="text-lg text-gray-600 mb-12">
-            The project reflects the home-building side of Akamai Builds, where layout, livability, materials, and indoor-outdoor connection all need to work together.
+            The project reflects how North Ninety Homes approaches a custom build, where layout, livability, materials, and indoor-outdoor connection all need to work together.
           </p>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12">
@@ -126,7 +126,7 @@ export default function MagnoliaHill() {
         <div className="container text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">Planning a Custom Home?</h2>
           <p className="text-lg text-gray-300 mb-8">
-            Akamai Builds can help shape the plan, the finishes, the schedule, and the path from idea to final walkthrough.
+            North Ninety Homes can help shape the plan, the finishes, the schedule, and the path from idea to final walkthrough.
           </p>
           <Link href="/contact" className="inline-block btn-primary">
             Schedule a Consultation

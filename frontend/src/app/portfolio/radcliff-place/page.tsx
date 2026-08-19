@@ -6,7 +6,7 @@ import { projectGalleries } from '@/lib/site'
 import { ArrowLeft } from 'lucide-react'
 
 export const metadata = {
-  title: 'Radcliff Place | Akamai Builds Portfolio',
+  title: 'Radcliff Place | North Ninety Homes Portfolio',
   description: 'A strategic remodel concept creating a connected, modern living space.',
 }
 
@@ -49,7 +49,7 @@ export default function RadcliffPlace() {
           <div className="bg-secondary p-12 rounded-lg">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Coming Soon</h2>
             <p className="text-lg text-gray-600 mb-8">
-              This remodel concept preserves the original site&apos;s renovation portfolio direction while keeping the public brand under Akamai Builds. Check back for the transformation as the project becomes a connected, modern living space.
+              A connected, modern living-space remodel currently in progress. Check back for the transformation.
             </p>
             <Link href="/portfolio" className="inline-block btn-primary">
               View Other Projects
@@ -85,7 +85,7 @@ export default function RadcliffPlace() {
         <div className="container text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">Ready to Start a Remodel?</h2>
           <p className="text-lg text-gray-300 mb-8">
-            Akamai Builds can help with full renovations, targeted remodels, and construction planning that ties the whole home together.
+            North Ninety Homes can help with full renovations, targeted remodels, and construction planning that ties the whole home together.
           </p>
           <Link href="/contact" className="inline-block btn-primary">
             Get in Touch

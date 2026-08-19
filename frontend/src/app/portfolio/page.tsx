@@ -5,8 +5,8 @@ import { Footer } from '@/components/Footer'
 import { portfolioCategories } from '@/lib/site'
 
 export const metadata = {
-  title: 'Portfolio | Akamai Builds',
-  description: 'Explore Akamai Builds work across custom homes, renovations, pools, backyards, outdoor kitchens, firepits, and custom construction.',
+  title: 'Portfolio | North Ninety Homes',
+  description: 'Custom homes, whole-home renovations, and remodels built by North Ninety Homes in Utah County.',
 }
 
 export default function Portfolio() {
@@ -18,7 +18,7 @@ export default function Portfolio() {
       <section className="bg-primary text-white py-20">
         <div className="container">
           <h1 className="text-5xl md:text-6xl font-bold mb-6">Portfolio</h1>
-          <p className="text-xl text-gray-300">Custom homes, renovations, pools, backyards, outdoor kitchens, firepits, and custom build work.</p>
+          <p className="text-xl text-gray-300">Custom homes, whole-home renovations, and remodels across Utah County.</p>
         </div>
       </section>
 
@@ -60,7 +60,7 @@ export default function Portfolio() {
         <div className="container max-w-3xl text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">Built Across the Details</h2>
           <p className="text-lg text-gray-600 mb-8">
-            Akamai Builds is comfortable working across custom homes, remodels, outdoor construction, design, fabrication, concrete, masonry, carpentry, tile, and finish details. That range is what lets projects feel cohesive instead of pieced together.
+            North Ninety Homes works across framing, carpentry, tile, cabinetry, and finish details. That range is what lets a home feel cohesive instead of pieced together.
           </p>
           <Link href="/contact" className="inline-block btn-primary">
             Talk Through a Project
